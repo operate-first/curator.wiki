@@ -8,4 +8,4 @@ This will pull the latest changes from the upstream and merge them into the loca
 
 1. Copy the console folder outside of the repository
 2. Run `git init` inside the console folder
-3. Follow the instructions listed [here.](https://github.com/openshift/console#deploying-a-custom-image-to-an-openshift-cluster). Note: make sure to run the listed commands in the directory above the console folder.
+3. Follow the instructions listed [here.](https://github.com/openshift/console#deploying-a-custom-image-to-an-openshift-cluster) Note: make sure to run the listed commands in the directory above the console folder.
